@@ -3,6 +3,8 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { ButtonModule } from 'primeng/button';
 import { UserPrediction } from '../../../home/models/user-prediction.model';
 
+import { ACTIVE_SEASON } from '../../../../core/config/season.config';
+
 @Component({
   selector: 'app-season-ticket-component',
   imports: [ButtonModule, DatePipe],
@@ -10,6 +12,8 @@ import { UserPrediction } from '../../../home/models/user-prediction.model';
   styleUrl: './season-ticket-component.css',
 })
 export class SeasonTicketComponent {
+  protected readonly activeSeason = ACTIVE_SEASON;
+
   @Input() userPrediction: UserPrediction | null = null;
   @Output() editPrediction = new EventEmitter<void>();
   @Input() editable = false;

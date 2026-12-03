@@ -59,6 +59,13 @@ describe('ScoresPageComponent', () => {
     expect(component).toBeTruthy();
   });
 
+  it('should display the active season', () => {
+    fixture.detectChanges();
+
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('.scores-kicker')?.textContent?.trim()).toBe('Temporada 2030/31');
+  });
+
   it('should load predictions and season results on init', () => {
     fixture.detectChanges();
 

@@ -9,6 +9,8 @@ import { UserPredictionCardComponent } from '../../components/user-prediction-ca
 import { PredictionFacade } from '../../../predictions/facade/predictions.facade';
 import { ProgressSpinnerModule } from 'primeng/progressspinner';
 
+import { ACTIVE_SEASON } from '../../../../core/config/season.config';
+
 @Component({
   selector: 'app-home-page-component',
   imports: [
@@ -25,6 +27,8 @@ import { ProgressSpinnerModule } from 'primeng/progressspinner';
   styleUrl: './home-page-component.css',
 })
 export class HomePageComponent implements OnInit {
+  protected readonly activeSeason = ACTIVE_SEASON;
+
   detailVisible = false;
   selectedUserPrediction: UserPrediction | null = null;
   predictionFacade = inject(PredictionFacade);

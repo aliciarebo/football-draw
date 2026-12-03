@@ -48,6 +48,14 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "testing": {
+              "fileReplacements": [
+                {
+                  "replace": "src/app/core/config/season.config.ts",
+                  "with": "src/app/core/config/season.config.mock.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -65,7 +73,10 @@
           "defaultConfiguration": "development"
         },
         "test": {
-          "builder": "@angular/build:unit-test"
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "buildTarget": "football-draw:build:development,testing"
+          }
         },
         "lint": {
           "builder": "@angular-eslint/builder:lint",
