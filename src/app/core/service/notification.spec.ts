@@ -1,4 +1,5 @@
 import { TestBed } from '@angular/core/testing';
+import { MessageService } from 'primeng/api';
 
 import { Notification } from './notification.service';
 
@@ -6,7 +7,7 @@ describe('Notification', () => {
   let service: Notification;
 
   beforeEach(() => {
-    TestBed.configureTestingModule({});
+    TestBed.configureTestingModule({ providers: [MessageService] });
     service = TestBed.inject(Notification);
   });
 
