@@ -54,6 +54,10 @@
                 {
                   "replace": "src/app/core/config/season.config.ts",
                   "with": "src/app/core/config/season.config.mock.ts"
+                },
+                {
+                  "replace": "src/environment/environment.ts",
+                  "with": "src/environment/environment.testing.ts"
                 }
               ]
             }
