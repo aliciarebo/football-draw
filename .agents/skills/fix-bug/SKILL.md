@@ -39,6 +39,24 @@ without introducing regressions.
 - Do not weaken assertions to make tests pass.
 - Stop after three unsuccessful correction attempts.
 
+## Simplicity and efficiency
+
+- Prefer existing project tools and testing utilities.
+- Use standard Angular and Vitest testing patterns.
+- Prefer mocks and dependency isolation over custom
+  diagnostic infrastructure.
+- Avoid creating temporary scripts unless necessary.
+- Explain why additional infrastructure is required
+  before introducing it.
+- Avoid repeatedly executing equivalent diagnostics.
+- Group validation commands when safe and practical.
+- Request only the minimum permissions required.
+- Clean up temporary diagnostic files.
+- If a historical failure cannot be reproduced,
+  distinguish confirmed facts from hypotheses.
+- Do not overengineer solutions.
+- Prefer the simplest solution supported by evidence.
+
 ## Restrictions
 
 - Never use explicit any.
