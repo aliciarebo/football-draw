@@ -105,6 +105,13 @@ describe('HomePageComponent', () => {
     expect(component).toBeTruthy();
   });
 
+  it('should display the active season', () => {
+    fixture.detectChanges();
+
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('.home-kicker')?.textContent?.trim()).toBe('Temporada 2030/31');
+  });
+
   it('should load predictions on init', () => {
     fixture.detectChanges();
 

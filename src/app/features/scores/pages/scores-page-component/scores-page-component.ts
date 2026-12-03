@@ -5,6 +5,8 @@ import { PredictionFacade } from '../../../predictions/facade/predictions.facade
 import { SeasonResultFacade } from '../../facade/season-results.facade';
 import { ProgressSpinnerModule } from 'primeng/progressspinner';
 
+import { ACTIVE_SEASON } from '../../../../core/config/season.config';
+
 @Component({
   selector: 'app-scores-page-component',
   imports: [ScoresTableComponent, ProgressSpinnerModule],
@@ -12,6 +14,8 @@ import { ProgressSpinnerModule } from 'primeng/progressspinner';
   styleUrl: './scores-page-component.css',
 })
 export class ScoresPageComponent implements OnInit {
+  protected readonly activeSeason = ACTIVE_SEASON;
+
   readonly predictionFacade = inject(PredictionFacade);
 
   readonly seasonResultFacade = inject(SeasonResultFacade);

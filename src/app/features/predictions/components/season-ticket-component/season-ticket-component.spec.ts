@@ -83,6 +83,16 @@ describe('SeasonTicketComponent', () => {
     expect(component).toBeTruthy();
   });
 
+  it('should display the active season', () => {
+    fixture.componentRef.setInput('userPrediction', prediction);
+    fixture.detectChanges();
+
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('.receipt-header > p:last-child')?.textContent?.trim()).toBe(
+      'Temporada 2030/31',
+    );
+  });
+
   it('should not render ticket when there is no prediction', () => {
     component.userPrediction = null;
 
